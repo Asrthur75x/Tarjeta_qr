@@ -1,0 +1,58 @@
+html {
+    font-size: 62.5%;
+    box-sizing: border-box;
+}
+*, *:before, *:after {
+    box-sizing: inherit;
+    margin: 0;
+    padding: 0;
+}
+body {
+    font-family: "Roboto", sans-serif;
+    font-size: 1.6rem;
+    line-height: 1.8;
+    background-color: rgb(209, 234, 255);
+    height: 100vh;
+    display: flex;
+    justify-content: center; 
+    align-items: center;
+}
+
+img {
+    max-width: 100%;
+    display: block;
+}
+
+.contenedor{
+    width: min(90%, 120rem);
+    margin: 0 auto;
+}
+
+.fondo{
+    background-color: #fff;
+    border-radius: 2rem;
+    width: 35rem;
+}
+
+.contenido{
+    padding: 2rem 2rem 4rem 2rem;
+}
+
+
+.contenido img{
+    border-radius: 1rem;
+}
+
+.informacion{
+    text-align: center;
+}
+
+.informacion h1{
+    font-size: 2.5rem;
+    line-height: 1.5;
+    margin: 2rem 0 1rem 0;    
+}
+
+.informacion p{
+    color: #898989;
+}
